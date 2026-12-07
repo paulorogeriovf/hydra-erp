@@ -6,22 +6,25 @@ feedbacks para versão 2.0 completa do ERP
 
 prazo definido para conclusão fev/2027
 
+prioridades!
+-adicionar area para soma de produtos por meio de leltor de codigo de barras fisico disponivel na loja via cabo usb , add codigo de barras aos produtos no banco de dados integrando essa nova funcionalidade ao ERP em funcionamento 
+-corrigir aba de informações cadastrais da empresa em configurações 
+-opção de modificar notinha 
+-limitar tamanho do historico e comissoes exibido 
+
 -pensar melhor em nomes e sobrenomes iguais para encontrar quando cadastrar notas
 -backup automatico na nuvem 
 -comissao gerada apenas apos o recebimento do valor 
 -opção de cancelar algumas operações com senha de adm 
 -adicionar cobranças em massa 
--limitar tamanho do historico exibido 
 -implementar um novo layout mais bonito e moderno 
--opção de modificar notinha 
 -produtos no orçamento devem ir na ordem selecionada pois facilita a conferencia 
 -ajustar caminhos , sempre ao voltar .. voltar para o mesmo lugar onde estava , por exemplo nas notinhas / cobranças para facilitar e agilizar no dia a dia 
--adicionar area para soma de produtos por meio de leltor de codigo de barras fisico disponivel na loja via cabo usb , add codigo de barras aos produtos no banco de dados integrando essa nova funcionalidade ao ERP em funcionamento 
 -adicionar perfil para cada funcionario e definir privilegios
--corrigir aba de informações cadastrais da empresa em configurações 
 -deixar o sistema com mais formas de personalização nas configurações
 -add modo claro / modo escuro 
 -adicionar a possibilidade de foto de perfil para melhor visualização 
+
 
 feedbacks pessoais para uma proxima versão
 
