@@ -11,20 +11,19 @@ prioridades!
 -corrigir aba de informações cadastrais da empresa em configurações 
 -opção de modificar notinha 
 -limitar tamanho do historico e comissoes exibido 
+-produtos no orçamento devem ir na ordem selecionada pois facilita a conferencia 
+-comissao gerada apenas apos o recebimento do valor 
 
 -pensar melhor em nomes e sobrenomes iguais para encontrar quando cadastrar notas
 -backup automatico na nuvem 
--comissao gerada apenas apos o recebimento do valor 
 -opção de cancelar algumas operações com senha de adm 
 -adicionar cobranças em massa 
 -implementar um novo layout mais bonito e moderno 
--produtos no orçamento devem ir na ordem selecionada pois facilita a conferencia 
 -ajustar caminhos , sempre ao voltar .. voltar para o mesmo lugar onde estava , por exemplo nas notinhas / cobranças para facilitar e agilizar no dia a dia 
 -adicionar perfil para cada funcionario e definir privilegios
 -deixar o sistema com mais formas de personalização nas configurações
 -add modo claro / modo escuro 
 -adicionar a possibilidade de foto de perfil para melhor visualização 
-
 
 feedbacks pessoais para uma proxima versão
 
