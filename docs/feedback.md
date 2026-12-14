@@ -13,6 +13,7 @@ prioridades!
 -limitar tamanho do historico e comissoes exibido 
 -produtos no orçamento devem ir na ordem selecionada pois facilita a conferencia 
 -comissao gerada apenas apos o recebimento do valor 
+-implementar uma maneira de realizar a atualização da versao do sistema de forma automatica para facilitar ao client
 
 -pensar melhor em nomes e sobrenomes iguais para encontrar quando cadastrar notas
 -backup automatico na nuvem 
