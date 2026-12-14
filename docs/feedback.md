@@ -32,6 +32,7 @@ feedbacks pessoais para uma proxima versão
 -implementar para uso em dispositivos moveis na loja 
 -tirar o ERP de local host e tratar sua segurança 
 -adicionar uma IA local , na qual faz tarefa basicas e auxilia tambem nas tarefas como um copiloto
+-integrar ao banco de dados do serviço de TJ Sistemas
 
 -Hydra AI 
 -APP Hydra
