@@ -4,7 +4,7 @@ primeira versão atendeu todas espectativas e atende 100% ao pedido feito pelo c
 
 feedbacks para versão 2.0 completa do ERP
 
-prazo definido para conclusão fev/2027
+prazo definido para conclusão jul/2027
 
 prioridades!
 -adicionar area para soma de produtos por meio de leltor de codigo de barras fisico disponivel na loja via cabo usb , add codigo de barras aos produtos no banco de dados integrando essa nova funcionalidade ao ERP em funcionamento 
